@@ -1,0 +1,25 @@
+# Build artifacts
+/code_agent
+/main
+*.exe
+*.test
+*.out
+
+# Logs
+*.log
+
+# Local config & secrets
+.env
+.env.*
+run.sh
+
+# Readline history
+.history
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code workspace
+.claude/
